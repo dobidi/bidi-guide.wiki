@@ -14,4 +14,5 @@ We shared our concerns on the issue and things we have done in past. We decided 
 * Share success stories
 * Make badge for those who implement bidi support
 * Have regular (at least seasonal) virtual meeting
+* Document all activities so far
 * Mostafa has some blog posts in this regard. He will translate them into English
